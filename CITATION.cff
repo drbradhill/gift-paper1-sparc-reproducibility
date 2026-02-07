@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this data/software, please cite the accompanying manuscript and the SPARC source paper."
+title: "GIFT Paper 1 SPARC reproducibility capsule"
+authors:
+  - family-names: Hill
+    given-names: Bradley B.
+license: "CC-BY-4.0"
+references:
+  - type: article
+    title: "SPARC. I. Mass Models for 175 Disk Galaxies with Spitzer Photometry and Accurate Rotation Curves"
+    authors:
+      - family-names: Lelli
+        given-names: Federico
+      - family-names: McGaugh
+        given-names: Stacy S.
+      - family-names: Schombert
+        given-names: James M.
+    year: 2016
+    journal: "Astronomical Journal"
+    volume: 152
+    number: 6
+    pages: 157

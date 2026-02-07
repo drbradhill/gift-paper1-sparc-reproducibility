@@ -1,0 +1,16 @@
+{
+  "deep_cut_gbar_ms2": 1.2e-11,
+  "N_deep_points": 1426,
+  "ODR_free_slope_m": 1.2431592272702623,
+  "ODR_free_slope_m_sd": 0.03766675521297999,
+  "ODR_free_intercept_b": 3.4194803208147513,
+  "ODR_free_intercept_b_sd": 0.424111250631827,
+  "ODR_fixed_slope_m": 0.5,
+  "ODR_fixed_intercept_b": -4.937422464229673,
+  "ODR_fixed_intercept_b_sd": 0.00434674474053862,
+  "a0_from_RAR_fixed_ms2": 1.333997671569972e-10,
+  "a0_from_RAR_fixed_95CI_ms2": [
+    1.282672643019281e-10,
+    1.3873764264319445e-10
+  ]
+}

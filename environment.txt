@@ -1,0 +1,3 @@
+Python: 3.11.2
+Platform: Linux-4.4.0-x86_64-with-glibc2.36
+Key packages: pandas 2.2.3, numpy 1.24.0

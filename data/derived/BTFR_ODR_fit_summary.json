@@ -1,0 +1,20 @@
+{
+  "N_galaxies": 123,
+  "ODR_free_slope_a": 0.2790833196347707,
+  "ODR_free_slope_a_sd": 0.006874598936303143,
+  "ODR_free_intercept_c": -0.713640483554351,
+  "ODR_free_intercept_c_sd": 0.06977159342264638,
+  "ODR_fixed_slope_a": 0.25,
+  "ODR_fixed_intercept_c": -0.41920063974809185,
+  "ODR_fixed_intercept_c_sd": 0.005633259568107496,
+  "a0_from_BTFR_fixed_ms2": 1.5858885887821413e-10,
+  "a0_from_BTFR_fixed_95CI_ms2": [
+    1.4325438322168738e-10,
+    1.7556479316498963e-10
+  ],
+  "selection": {
+    "Q_max": 2,
+    "Inc_min_deg": 30,
+    "require_Vflat_gt0": true
+  }
+}

@@ -1,0 +1,5 @@
+CC-BY-4.0 for derived tables and code. Raw SPARC data remain under the original SPARC data-use/citation terms; see README.
+
+Note: This license applies only to original code and derived data products in this repository.
+It does not apply to third-party data included verbatim in data/raw/, which remain subject
+to the citation and usage terms specified by their original authors.

@@ -1,0 +1,19 @@
+{
+  "ml_disk": 0.5,
+  "ml_bulge": 0.5,
+  "sigma_log_gbar_floor": 0.1,
+  "sigma_log_gobs_floor": 0.02,
+  "sigma_log_Mbary_floor": 0.08,
+  "deep_cut_mode": "g_bar < f_deep * a0_seed",
+  "f_deep": 0.1,
+  "a0_seed_ms2": 1.2e-10,
+  "BTFR_selection": {
+    "Q_max": 2,
+    "Inc_min_deg": 30,
+    "require_Vflat_gt0": true
+  },
+  "RAR_selection": {
+    "use_all_Q": true
+  },
+  "odr_maxit": 1000
+}
