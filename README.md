@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18513729.svg)](https://doi.org/10.5281/zenodo.18513729)
+
 # Reproducibility Capsule for “Universal Acceleration from Boundary Addressability”
 (SPARC RAR/BTFR Verification)
 
